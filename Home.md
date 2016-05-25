@@ -12,7 +12,7 @@ Scope of product is vast, starting with the home use ending scientific calculati
 
 The program opens in a window. Data input from the keyboard or the mouse. The output result produced in the program window.
 
-**product Perspective**
+**Product Perspective**
 
 At the moment, the program has a calculator mode: Standard. In future versions it is planned to add to the engineering mode, allowing the user to perform these actions:
 trigonometric and hyperbolic functions, natural and decimal logarithms, exponentiation (for squares and cubes marked with separate buttons). Inverse function (root extract for exponentiation) are available through the box «Inv» (reset automatically).
