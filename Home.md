@@ -1,25 +1,24 @@
-ведение
+The document contains a general description and specification of requirements for software product "Calculator".
 
-Документ содержит общее описание и спецификацию требований для программного продукта "Калькулятор".
+appointment
 
-Назначение
+Performing operations on numbers or algebraic formulas.
 
-Выполнение операций над числами или алгебраическими формулами.
+Application area
 
-Область применения
+Scope of product is vast, starting with the home use ending scientific calculations.
 
-Область применения продукта очень обширна: начиная с домашнего применения заканчивая научными расчетами.
+Overview
 
-Обзор
+The program opens in a window. Data input from the keyboard or the mouse. The output result produced in the program window.
 
-Программа открывается в окне. Ввод данных производится с клавиатуры или с помощью мыши. Вывод результата производится в в окне программы.
+product Perspective
 
-Перспектива продукта 
+At the moment, the program has a calculator mode: Standard. In future versions it is planned to add to the engineering mode, allowing the user to perform these actions:
+trigonometric and hyperbolic functions, natural and decimal logarithms, exponentiation (for squares and cubes marked with separate buttons). Inverse function (root extract for exponentiation) are available through the box «Inv» (reset automatically).
+translation of a degree in minutes and seconds (back through the «Inv» box), the calculation of factorials (for non-integer argument instead of the factorial is calculated gamma function Γ (x + 1)).
+group transactions (with parentheses buttons have nesting level indicator), switching display modes (fixed / floating point).
+the modulo
+bitwise operations: AND, OR, NOT, XOR. Before calculating the fractional part is discarded.
 
-В данный момент программа калькулятор имеет один режим работы: Стандартный. В дальнейших версиях планируется добавление инженерного режима, что позволит пользователю выполнять такие действия:
-тригонометрические и гиперболические функции, натуральный и десятичный логарифмы, возведение в степень (для квадратов и кубов выделены отдельные кнопки). Обратные функции (извлечение корня для возведения в степень) доступны через флажок «Inv» (сбрасывается автоматически).
-перевод долей градуса в минуты и секунды (обратно через флажок «Inv»), вычисление факториалов (для нецелого аргумента вместо факториала вычисляется гамма-функция Γ(x+1)).
-группировка операций (кнопки со скобками, есть индикатор уровня вложенности), переключение режимов отображения (фиксированная/плавающая точка).
-вычисление остатка от деления
-побитовые операции: AND, OR, NOT, XOR. Перед вычислением дробная часть отбрасывается.
-Так же планируется добавление запоминания результатов вычислений (функция истории).
+It is also planned to add memory calculation results (feature story).
